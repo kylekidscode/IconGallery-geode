@@ -1,6 +1,10 @@
 # Changelog
 
-### <cy>v1.0.0-beta.5</c> (Latest)
+### <cy>v1.0.0-beta.6</c> (Latest)
+
+* <co>Ported to Geode 6.1.0</c>
+
+### <cy>v1.0.0-beta.5</c>
 
 * <co>Ported to Geometry Dash 2.209</c>
 
